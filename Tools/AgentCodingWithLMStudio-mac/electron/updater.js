@@ -113,7 +113,7 @@ function capsule(version, notesUrl) {
   const root = host.attachShadow({ mode: "closed" });
   root.innerHTML = \`<style>
     .capsule {
-      position: fixed; top: 14px; right: 64px; z-index: 2147483647;
+      position: fixed; top: 14px; right: 102px; z-index: 2147483647;
       display: flex; align-items: center; gap: 10px;
       padding: 6px 6px 6px 14px; border-radius: 999px;
       background: #1d1d1f; color: #fff;
