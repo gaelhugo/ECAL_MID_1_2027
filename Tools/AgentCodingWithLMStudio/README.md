@@ -140,7 +140,7 @@ src/
 │   ├── hands-detection-avec-mediapipe.json # JavaScript: 4 steps, webcam + MediaPipe Hands → landmarks → thumbs-up
 │   ├── raster-image.json       # JavaScript: 8 steps (prompt + code), canvas … mouse
 │   ├── p5-particules.json      # p5.js: 5 steps
-│   ├── three-curiosity-rover.json # three.js: 9 steps, Sol 3070 Mont Mercou scene (assets in assets/curiosity-rover/)
+│   ├── three-curiosity-rover.json # three.js: 21 steps, Sol 3070 Mont Mercou scene (assets in assets/curiosity-rover/)
 │   ├── three-vague-de-cubes.json # three.js: 5 steps
 │   └── dom-palette.json        # DOM: 5 steps
 ├── notebook/                   # Cell, CellActions, CellInserter, CellOutput, CodeEditor,
