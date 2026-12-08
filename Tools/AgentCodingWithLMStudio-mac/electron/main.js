@@ -59,10 +59,17 @@ function allowCamera(appUrl) {
   const fromApp = (origin) => !origin || origin === appUrl || origin === "null";
   session.defaultSession.setPermissionCheckHandler(
     (_contents, permission, origin) =>
-      permission === "media" && fromApp(origin),
+      (permission === "media" || permission === "fullscreen") &&
+      fromApp(origin),
   );
   session.defaultSession.setPermissionRequestHandler(
     async (_contents, permission, callback, details) => {
+      if (permission === "fullscreen") {
+        const origin =
+          details.securityOrigin ||
+          (details.requestingUrl ? new URL(details.requestingUrl).origin : "");
+        return callback(fromApp(origin));
+      }
       const wantsVideo = details.mediaTypes?.includes("video");
       if (
         permission !== "media" ||

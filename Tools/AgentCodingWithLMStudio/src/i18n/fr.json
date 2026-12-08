@@ -38,6 +38,8 @@
 
   "preview.title": "Aperçu",
   "preview.reload": "Relancer l’aperçu avec le code actuel",
+  "preview.fullscreen": "Afficher l’aperçu en plein écran",
+  "preview.exitFullscreen": "Quitter le plein écran",
   "preview.none": "Aucune cellule exécutée",
   "preview.empty": "Exécutez une cellule pour voir le résultat",
   "preview.loaded.one": "{count} cellule chargée",

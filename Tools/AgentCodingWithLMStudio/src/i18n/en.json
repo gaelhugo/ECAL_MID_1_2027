@@ -38,6 +38,8 @@
 
   "preview.title": "Preview",
   "preview.reload": "Reload the preview with the current code",
+  "preview.fullscreen": "Show preview in fullscreen",
+  "preview.exitFullscreen": "Exit fullscreen",
   "preview.none": "No cell run yet",
   "preview.empty": "Run a cell to see the result",
   "preview.loaded.one": "{count} cell loaded",
