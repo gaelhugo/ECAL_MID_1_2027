@@ -27,7 +27,7 @@ Vanilla JS + Vite. Commentaires du code source en français.
   Publier traduit automatiquement le titre du processus, les titres de chaque étape (`title_fr` / `title_en`), les prompts et les commentaires/textes du code (`fr ↔ en`) via le LLM actif,
   puis envoie `src/examples/<slug>.json` sur `gaelhugo/ECAL_MID_1_2027` via l'API GitHub Contents (`PUT` / `DELETE`).
 - Modes (`src/runtime/modes.js`) : `vanilla` (JavaScript canvas, défaut), `p5` (p5.js 1.11.13, mode global),
-  `three` (three.js r186 → `window.THREE` + `THREE.OrbitControls`, via `runtime/libs/three-global.js?worker&url`,
+  `three` (three.js r186 → `window.THREE` + `THREE.OrbitControls` + `THREE.GLTFLoader`, via `runtime/libs/three-global.js?worker&url`,
   module ES donc cellules « deferred »), `dom` (page entière, helper `css()`). Champ `"mode"` du JSON ;
   le menu n'affiche que les processus du mode choisi, chaque mode a son « Nouveau processus ».
   Un mode fournit : style de base, bibliothèque (aperçu = fichiers locaux, export = CDN), règles du prompt système.

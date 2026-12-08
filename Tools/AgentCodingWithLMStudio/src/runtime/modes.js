@@ -84,12 +84,13 @@ export const MODES = {
         `<script type="module">
   import * as THREE from "three";
   import { OrbitControls } from "three/addons/controls/OrbitControls.js";
-  window.THREE = { ...THREE, OrbitControls };
+  import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+  window.THREE = { ...THREE, OrbitControls, GLTFLoader };
 </script>`,
       ],
     },
     rules: [
-      `three.js r${THREE_VERSION.split(".")[1]} is available in the global THREE object (THREE.Scene, THREE.Mesh, THREE.MeshStandardMaterial…), as well as THREE.OrbitControls. Never write an import.`,
+      `three.js r${THREE_VERSION.split(".")[1]} is available in the global THREE object (THREE.Scene, THREE.Mesh, THREE.MeshStandardMaterial…), as well as THREE.OrbitControls and THREE.GLTFLoader. Never write an import.`,
       "If the scene, camera or renderer is missing, create it yourself: const renderer = new THREE.WebGLRenderer({ antialias: true }), sized to the window, added with document.body.appendChild(renderer.domElement), and a resize listener that updates the renderer size and camera.aspect (then camera.updateProjectionMatrix()).",
       "The animation loop: renderer.setAnimationLoop(loop), where function loop(time) calls update(time) then renderer.render(scene, camera). To animate, redefine update() (or a function it calls) in a later cell.",
       "Objects added to the scene (scene.add) stay from one frame to the next: create them once, keep them in global variables and change their properties (position, rotation, scale, material.color…) in update(). To replace an object from a previous cell, remove it with scene.remove() before adding the new one.",

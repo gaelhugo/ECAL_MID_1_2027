@@ -44,7 +44,7 @@ A hosted version runs at **https://editor.proce55us.com/** (project homepage: **
 | ---------- | -------------------------------------------------------------------------------------------------------------- |
 | JavaScript | **Simple canvas** (default) · **ASCII Blobs** · **Hands detection (MediaPipe)** · **Raster Image**             |
 | p5.js      | **Particules / Particles** — canvas → particles → motion → mouse attraction → trails                           |
-| three.js   | **Vague de cubes / Cube wave** — scene → lit cube → wave grid → OrbitControls → color                          |
+| three.js   | **Curiosity sur Mars (Mont Mercou) / Curiosity on Mars (Mont Mercou)** · **Vague de cubes / Cube wave**        |
 | DOM        | **Palette de couleurs / Color palette** — header → cards → search filter → select → dark theme                 |
 
 ## Saving & reopening a processus (Download / Drag & Drop)
@@ -140,6 +140,7 @@ src/
 │   ├── hands-detection-avec-mediapipe.json # JavaScript: 4 steps, webcam + MediaPipe Hands → landmarks → thumbs-up
 │   ├── raster-image.json       # JavaScript: 8 steps (prompt + code), canvas … mouse
 │   ├── p5-particules.json      # p5.js: 5 steps
+│   ├── three-curiosity-rover.json # three.js: 9 steps, Sol 3070 Mont Mercou scene (assets in assets/curiosity-rover/)
 │   ├── three-vague-de-cubes.json # three.js: 5 steps
 │   └── dom-palette.json        # DOM: 5 steps
 ├── notebook/                   # Cell, CellActions, CellInserter, CellOutput, CodeEditor,
