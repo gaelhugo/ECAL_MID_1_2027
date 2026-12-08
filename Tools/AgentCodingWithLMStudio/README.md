@@ -44,7 +44,7 @@ A hosted version runs at **https://editor.proce55us.com/** (project homepage: **
 | ---------- | -------------------------------------------------------------------------------------------------------------- |
 | JavaScript | **Simple canvas** (default) · **ASCII Blobs** · **Hands detection (MediaPipe)** · **Raster Image**             |
 | p5.js      | **Particules / Particles** — canvas → particles → motion → mouse attraction → trails                           |
-| three.js   | **Curiosity sur Mars (Mont Mercou) / Curiosity on Mars (Mont Mercou)** · **Vague de cubes / Cube wave**        |
+| three.js   | **Vague de cubes / Cube wave** (default) · **Curiosity sur Mars (Mont Mercou) / Curiosity on Mars (Mont Mercou)** |
 | DOM        | **Palette de couleurs / Color palette** — header → cards → search filter → select → dark theme                 |
 
 ## Saving & reopening a processus (Download / Drag & Drop)

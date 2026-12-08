@@ -58,17 +58,24 @@ const newProcesses = Object.fromEntries(
 );
 
 const DEFAULT_PATH = "./simple-canvas.json";
+const DEFAULT_PATHS = {
+  vanilla: DEFAULT_PATH,
+  three: "./three-vague-de-cubes.json",
+};
 
 const buildExamples = () =>
-  Object.values(MODES).flatMap((mode) => [
-    newProcesses[mode.id],
-    ...Object.entries(loaded)
-      .sort(([a], [b]) =>
-        a === DEFAULT_PATH ? -1 : b === DEFAULT_PATH ? 1 : a.localeCompare(b),
-      )
-      .map(([, example]) => example)
-      .filter((example) => example.mode === mode),
-  ]);
+  Object.values(MODES).flatMap((mode) => {
+    const first = DEFAULT_PATHS[mode.id];
+    return [
+      newProcesses[mode.id],
+      ...Object.entries(loaded)
+        .sort(([a], [b]) =>
+          a === first ? -1 : b === first ? 1 : a.localeCompare(b),
+        )
+        .map(([, example]) => example)
+        .filter((example) => example.mode === mode),
+    ];
+  });
 
 // Pour chaque mode : « Nouveau processus » (une cellule vide), puis ses exemples
 export const examples = buildExamples();
