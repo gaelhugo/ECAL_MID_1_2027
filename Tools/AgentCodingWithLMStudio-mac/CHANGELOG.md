@@ -2,6 +2,12 @@
 
 `release.sh` publishes the section of the released version as the GitHub release notes — write it before releasing.
 
+## 1.4.5
+
+- **Preview fullscreen toggle**: added a fullscreen toggle button next to the reload button in the preview header (uses the native Fullscreen API in browsers and macOS Electron with an in-window fallback).
+- **Three.js `GLTFLoader` support**: exposed `THREE.GLTFLoader` alongside `THREE.OrbitControls` in both the preview runtime and standalone HTML exports.
+- **New `three.js` example — Curiosity on Mars (Mont Mercou)**: added a 21-step bilingual example recreating NASA's Sol 3070 Mont Mercou panoramic scene (360° terrain, Curiosity GLB, Mont Mercou cliff, Mount Sharp foothills, instanced rocks, 194° equirectangular panoramic pass with 100% argentic film grain, and camera presets) with static assets hosted on GitHub. **Cube wave** remains the default `three.js` example.
+
 ## 1.4.4
 
 - **Replace Cerebras with Cohere (`Command A`) in Settings**: replaced Cerebras (which now requires a payment method upfront) with **Cohere** (`https://dashboard.cohere.com/api-keys`, `command-a-03-2025`, free Trial API key with 1,000 requests/month and no credit card required).
